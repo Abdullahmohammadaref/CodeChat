@@ -4,7 +4,7 @@ A simple AWS app that fetches a GitHub repo and answers questions about its arch
 
 ## Demo
 
-<video src="https://github.com/Abdullahmohammadaref/CodeChat/raw/main/demo.mp4" controls="controls" style="max-width: 100%;"></video>
+![Demo](./demo.gif)
 
 ## Structure
 
