@@ -2,6 +2,10 @@
 
 A simple AWS app that fetches a GitHub repo and answers questions about its architecture and bugs using Amazon Nova Lite via Amazon Bedrock.
 
+## Demo
+
+<video src="https://github.com/Abdullahmohammadaref/CodeChat/raw/main/demo.mp4" controls="controls" style="max-width: 100%;"></video>
+
 ## Structure
 
 - `backend/` - Lambda function (`lambda_function.py`, Python 3.13 + Bedrock `converse` API), `iam-policy.json`, and `test-event.json`.
