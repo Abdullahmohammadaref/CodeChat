@@ -1,0 +1,3 @@
+{
+  "body": "{\"repoName\": \"chalk/chalk\", \"repoContext\": \"=== FILE: source/index.js ===\\nexport function chalk() { return 'styled'; }\", \"message\": \"Create a small Mermaid diagram showing the exported API.\", \"history\": [{\"role\": \"user\", \"text\": \"What does source/index.js export?\"}, {\"role\": \"assistant\", \"text\": \"It exports the chalk function.\"}]}"
+}
