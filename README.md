@@ -6,7 +6,26 @@ A simple AWS app that fetches a GitHub repo and answers questions about its arch
 
 ![Demo](./demo.gif)
 
-## Structure
+## Architecture & Structure
+
+```mermaid
+flowchart TD
+    S3["<b>Amazon S3</b><br/>Static HTML interface"]
+    B["<b>Browser</b><br/>Repository URL + task prompt"]
+    L["<b>AWS Lambda</b><br/>Request handler · scoped IAM role"]
+    BR["<b>Amazon Bedrock</b><br/>Nova Lite inference"]
+    R["<b>Browser Response</b><br/>Rendered analysis result"]
+    CW["CloudWatch logs · budget alert monitors cost"]
+
+    S3 --> B
+    B --> L
+    L -->|invoke| BR
+    BR --> R
+    R ~~~ CW
+
+    style L stroke-width:2.5px
+```
+
 
 - `backend/` - Lambda function (`lambda_function.py`, Python 3.13 + Bedrock `converse` API), `iam-policy.json`, and `test-event.json`.
 - `frontend/` - Single-page UI (`app.html`).
